@@ -25,6 +25,7 @@ export default function App() {
     </div>
   );
 }
+console.log(<DifferentContent test={23}>111</DifferentContent>);
 
 function Tabbed({ content }) {
   const [activeTab, setActiveTab] = useState(0);
